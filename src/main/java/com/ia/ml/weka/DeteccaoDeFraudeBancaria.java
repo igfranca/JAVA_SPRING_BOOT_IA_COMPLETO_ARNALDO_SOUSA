@@ -95,6 +95,8 @@ public class DeteccaoDeFraudeBancaria {
     adicionarTransacao(150, "nacional", "nao");
     adicionarTransacao(300, "nacional", "nao");
     adicionarTransacao(400, "nacional", "nao");
+    adicionarTransacao(1200, "nacional", "nao");
+    adicionarTransacao(900, "nacional", "nao");
 
     // Exemplos adicionais:
     // Transacoes com valores medios/altos em territorio nacional
@@ -158,11 +160,11 @@ public class DeteccaoDeFraudeBancaria {
       String resultado3 = detector.classificarTransacao(10000, "internacional");
       String resultado4 = detector.classificarTransacao(150, "nacional");
       String resultado5 = detector.classificarTransacao(7500, "internacional");
-      String resultado6 = detector.classificarTransacao(300, "nacional");
+      String resultado6 = detector.classificarTransacao(1250, "nacional");
       String resultado7 = detector.classificarTransacao(8000, "internacional");
-      String resultado8 = detector.classificarTransacao(400, "nacional");
-      String resultado9 = detector.classificarTransacao(2300, "nacional");
-      String resultado10 = detector.classificarTransacao(450, "internacional");
+      String resultado8 = detector.classificarTransacao(1200, "nacional");
+      String resultado9 = detector.classificarTransacao(1500, "nacional");
+      String resultado10 = detector.classificarTransacao(1600, "nacional");
 
       // Impressao dos resultados
       System.out.println("Teste 1: " + resultado1);
